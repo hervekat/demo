@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1e293b"/>
+  <g transform="translate(256,266)">
+    <path d="M -70 -140 L 70 -140 L 70 -100 L 100 -60 L 100 160 Q 100 180 80 180 L -80 180 Q -100 180 -100 160 L -100 -60 L -70 -100 Z"
+          fill="#f97316" stroke="#0f172a" stroke-width="10" stroke-linejoin="round"/>
+    <rect x="-40" y="-170" width="80" height="40" rx="8" fill="#f97316" stroke="#0f172a" stroke-width="10"/>
+    <text x="0" y="60" font-family="Arial, sans-serif" font-size="90" font-weight="700" fill="#0f172a" text-anchor="middle">OIL</text>
+  </g>
+</svg>
