@@ -26,7 +26,7 @@ export default function Stock() {
       <PageHeader title="Stock" />
       <div className="flex flex-col gap-4 p-4">
         {alertes.length > 0 && (
-          <Card className="border-amber-300 bg-amber-50">
+          <Card className="!border-amber-300 !bg-amber-50">
             <p className="text-sm font-semibold text-amber-800">⚠ {alertes.length} article(s) sous le seuil d'alerte</p>
           </Card>
         )}

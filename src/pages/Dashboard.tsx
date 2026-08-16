@@ -113,14 +113,14 @@ export default function Dashboard() {
           <>
             {alertesStock.length > 0 && (
               <Link to="/stock">
-                <Card className="border-amber-300 bg-amber-50">
+                <Card className="!border-amber-300 !bg-amber-50">
                   <p className="text-sm font-semibold text-amber-800">⚠ {alertesStock.length} article(s) sous le seuil d'alerte de stock</p>
                 </Card>
               </Link>
             )}
 
             {produitsAPerte.length > 0 && (
-              <Card className="border-red-300 bg-red-50">
+              <Card className="!border-red-300 !bg-red-50">
                 <p className="text-sm font-semibold text-red-800">⚠ Vente à perte sur la période</p>
                 <ul className="mt-1 flex flex-col gap-0.5">
                   {produitsAPerte.map((p) => (

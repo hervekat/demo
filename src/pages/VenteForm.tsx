@@ -138,7 +138,7 @@ export default function VenteForm() {
         </Field>
 
         {stockInsuffisant && (
-          <Card className="border-red-300 bg-red-50">
+          <Card className="!border-red-300 !bg-red-50">
             <p className="text-sm font-medium text-red-700">
               Stock insuffisant ({formatLitres(articleSelectionne!.stockActuel)} disponible). Le stock deviendra négatif.
             </p>

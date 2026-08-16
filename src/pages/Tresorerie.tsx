@@ -16,7 +16,7 @@ export default function Tresorerie() {
     <div>
       <PageHeader title="Trésorerie" back />
       <div className="flex flex-col gap-4 p-4">
-        <Card className="bg-slate-900">
+        <Card className="!bg-slate-900">
           <p className="text-xs font-medium text-slate-300">Solde de caisse</p>
           <p className={`text-3xl font-bold tabular-nums ${solde < 0 ? 'text-red-400' : 'text-white'}`}>{formatFCFA(solde)}</p>
         </Card>
